@@ -5,4 +5,4 @@ function add(fname,lname){
     return fname+lname
 }
 
-console.log(add("Vasanth","Kumar"));
+console.log(add("Kumar","Vasanth"));
